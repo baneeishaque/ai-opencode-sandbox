@@ -8,7 +8,7 @@
 # then update the @sha256:... below. The runner tarball (2.336.0, downloaded
 # at runtime by entrypoint.bash) is checksum-verified against the SHA-256
 # GitHub now publishes in each release's notes.
-FROM ubuntu:22.04@sha256:3b06811b2afd352be909dd088a004166d665dc76d38b13eada33522a9d915c6f
+FROM ubuntu:22.04@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f
 
 # All RUN steps use bash: set -o pipefail and brace-groups are bash-isms, and
 # Ubuntu /bin/sh is dash (which has neither). ENTRYPOINT already uses
